@@ -1,5 +1,5 @@
 {% set name = "dolphin" %}
-{% set version = "0.43.1" %}
+{% set version = "1.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/isce-framework/dolphin/archive/v{{ version }}.tar.gz
-  sha256: 6f2d698cbd824532833b65b22f46b21316aa21b585b249a6f1ba6006b2080175
+  sha256: b086855d2211eb2d763097d716d29cdf03ef9f4ac8394285382ad1a13ebd5dfb
 
 build:
   entry_points:
